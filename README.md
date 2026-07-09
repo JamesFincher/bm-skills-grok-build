@@ -9,16 +9,24 @@ A collection of public, open-source skills for builders — by [Brian Casel](htt
 
 ## Installation
 
-This repo is a Claude Code plugin marketplace. Add it once:
+This repo is a Grok Build plugin marketplace. Add it once:
 
 ```
-/plugin marketplace add buildermethods/bm-skills
+grok plugin marketplace add <your-fork-or-repo>/bm-skills-grok-build
 ```
 
-Then install any of the skills below:
+Then install any of the plugins below:
 
 ```
-/plugin install <skill-name>
+grok plugin install bm-prd-creator --trust
+grok plugin install bm-design-system --trust
+grok plugin install bm-favicon-creator --trust
+```
+
+You can also install a plugin directly from a local path:
+
+```
+grok plugin install ./plugins/bm-prd-creator --trust
 ```
 
 ## Skills
@@ -34,7 +42,7 @@ Then install any of the skills below:
 Guides you through turning a raw idea into a structured Product Requirements Document. Produces a complete `prd.md` plus a sequence of milestone prompt files you can hand to a coding agent to drive implementation.
 
 ```
-/plugin install bm-prd-creator
+grok plugin install bm-prd-creator --trust
 ```
 
 [Documentation for PRD Creator](https://buildermethods.com/prd-creator)
@@ -46,7 +54,7 @@ Guides you through turning a raw idea into a structured Product Requirements Doc
 Scaffolds a complete design system into a React + Tailwind v4 codebase: a single-page reference at `/admin/design-system` that previews and documents every primitive, plus reusable shadcn-style components and managed instructions in `AGENTS.md`/`CLAUDE.md` so future agents always defer to the system instead of drifting.
 
 ```
-/plugin install bm-design-system
+grok plugin install bm-design-system --trust
 ```
 
 [Documentation for Design System](https://buildermethods.com/ai-design-system)
@@ -58,7 +66,7 @@ Scaffolds a complete design system into a React + Tailwind v4 codebase: a single
 Generates a complete favicon set from a Lucide icon (or another source SVG you point to) — a rounded square with your chosen background and icon colors — then writes `favicon.ico`, `icon.svg`, `icon.png`, and `apple-touch-icon.png` to `public/` and wires the favicon meta tags into your layout.
 
 ```
-/plugin install bm-favicon-creator
+grok plugin install bm-favicon-creator --trust
 ```
 
 [Documentation for Favicon Creator](https://buildermethods.com/favicon-creator)

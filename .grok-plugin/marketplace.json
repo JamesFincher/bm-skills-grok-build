@@ -1,0 +1,43 @@
+{
+  "name": "bm-skills",
+  "description": "A collection of public open-source tools for builders, by Brian Casel @ Builder Methods (buildermethods.com).",
+  "owner": {
+    "name": "Brian Casel",
+    "email": "brian@buildermethods.com"
+  },
+  "plugins": [
+    {
+      "name": "bm-prd-creator",
+      "description": "Guides you through creating a Product Requirements Document (PRD) for a new app or feature.",
+      "category": "planning",
+      "source": {
+        "type": "local",
+        "path": "./plugins/bm-prd-creator"
+      },
+      "homepage": "https://buildermethods.com",
+      "keywords": ["prd", "planning", "product"]
+    },
+    {
+      "name": "bm-design-system",
+      "description": "Guides you through creating a design system for a new app or feature.",
+      "category": "design",
+      "source": {
+        "type": "local",
+        "path": "./plugins/bm-design-system"
+      },
+      "homepage": "https://buildermethods.com",
+      "keywords": ["design", "design-system", "ui"]
+    },
+    {
+      "name": "bm-favicon-creator",
+      "description": "Generate a complete favicon set from a Lucide icon (or another source SVG) and wire the meta tags into your codebase.",
+      "category": "design",
+      "source": {
+        "type": "local",
+        "path": "./plugins/bm-favicon-creator"
+      },
+      "homepage": "https://buildermethods.com",
+      "keywords": ["favicon", "design", "branding"]
+    }
+  ]
+}

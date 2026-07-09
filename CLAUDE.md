@@ -6,9 +6,15 @@ This repo is a collection of public open-source tools for builders, by Brian Cas
 
 Each plugin is a self-contained area of work or process, holding one or a few related skills used in that area. The list of plugins grows over time as new areas of work are introduced.
 
+This repo is configured for Grok Build first, with a `.grok-plugin/` marketplace manifest. The legacy `.claude-plugin/` files remain so the plugins also work in Claude Code.
+
 ```
+.grok-plugin/
+  marketplace.json
 plugins/
   bm-<plugin-name>/
+    .grok-plugin/
+      plugin.json
     .claude-plugin/
       plugin.json
     skills/
@@ -26,8 +32,8 @@ All plugin and skill names are prefixed with `bm-`. The same name must appear in
 A plugin's name (e.g. `bm-prd-creator`) must match in all of these places:
 
 1. The plugin folder name: `plugins/bm-<plugin-name>/`
-2. The `name` field in `plugins/bm-<plugin-name>/.claude-plugin/plugin.json`
-3. The `name` and `source` fields in the marketplace entry in `.claude-plugin/marketplace.json`
+2. The `name` field in `plugins/bm-<plugin-name>/.grok-plugin/plugin.json` (and `.claude-plugin/plugin.json` for Claude Code)
+3. The `name` and `source` fields in the marketplace entry in `.grok-plugin/marketplace.json` (and `.claude-plugin/marketplace.json` for Claude Code)
 
 `plugin.json` format:
 
@@ -36,7 +42,7 @@ A plugin's name (e.g. `bm-prd-creator`) must match in all of these places:
   "name": "bm-<plugin-name>",
   "description": "<what the plugin does — one line>",
   "version": "1.0.0",
-  "skills": "./skills/"
+  "keywords": ["..."]
 }
 ```
 
@@ -59,8 +65,8 @@ user_invocable: true
 
 ## Adding a new plugin
 
-1. Create `plugins/bm-<plugin-name>/.claude-plugin/plugin.json` and `plugins/bm-<plugin-name>/skills/` using the format above.
-2. Add a matching entry to the `plugins` array in `.claude-plugin/marketplace.json`.
+1. Create `plugins/bm-<plugin-name>/.grok-plugin/plugin.json` and `plugins/bm-<plugin-name>/skills/` using the format above. Keep `.claude-plugin/plugin.json` in sync if you want Claude Code support.
+2. Add a matching entry to the `plugins` array in `.grok-plugin/marketplace.json` (and `.claude-plugin/marketplace.json` for Claude Code).
 3. Add at least one skill (see below).
 
 ## Adding a new skill
